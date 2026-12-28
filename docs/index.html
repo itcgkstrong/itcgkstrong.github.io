@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IslandTech Computer Group | Database and application development and support</title>
+<meta name="description" content="IslandTech Computer Group: independent Oracle database development, systems analysis, data warehousing, ETL and reporting consulting, based in British Columbia.">
+<script>document.documentElement.className += " js";</script>
+<style>
+  :root {
+    --bg: #f6f8fa;
+    --heading: #0e4680;
+    --ink: #4b5663;
+    --muted: #5c6875;
+    --line: #d2d9e1;
+    --accent: #1558a8;
+    --placeholder: #e6ebf0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e151d;
+      --heading: #bcdcff;
+      --ink: #a3afbc;
+      --muted: #8794a2;
+      --line: #26313d;
+      --accent: #6db0f2;
+      --placeholder: #18222e;
+    }
+  }
+  h1, h2, h3, .toggle { color: var(--heading); }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main { max-width: 64rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; font-weight: 700; }
+  h1 { font-size: 2.2rem; margin: 0 0 .25rem; }
+  h3 { font-size: 1.05rem; margin: 1.5rem 0 .25rem;}
+  .tagline { font-size: 1.15rem; color: var(--muted); margin: 0 0 1.5rem; }
+
+  p { margin: 0 0 .75rem; max-width: 90%; color: var(--muted)}
+  ul { margin: 0 0 .75rem; padding-left: 1.2rem; }
+  li { margin-bottom: .35rem; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  a:focus-visible, .toggle:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  dl { margin: 0; }
+  dt { font-weight: 600; margin-top: .6rem; }
+  dd { margin: 0; color: var(--muted); }
+  header { border-top: 1px solid var(--line); padding-block-start: 1.25rem; margin-top: 1.5rem;}
+  footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+
+  /* Banner and logo */
+  .banner { width: 100%; margin: 0 0 1.5rem; align-items: center; }
+  .banner img { display: block; width: 50%; height: auto; margin: auto; }
+  .logo img { display: block; height: 3.5rem; width: auto; }
+
+  /* Sections */
+  section { border-top: 1px solid var(--line); margin-top: 1.25rem; }
+  .section-title { margin: 0; font-size: 1.35rem; }
+  .toggle {
+    all: unset;
+    box-sizing: border-box;
+    display: flex; align-items: center; justify-content: space-between;
+    width: 100%;
+    padding: .9rem 0;
+    cursor: pointer;
+    font: inherit;
+  }
+  .toggle::after { content: "+"; font-family: -apple-system, "Segoe UI", Arial, sans-serif; font-weight: 400; color: var(--accent); }
+  .toggle[aria-expanded="true"]::after { content: "\2212"; }
+  /* Animated open/close. Change --accordion-speed to adjust. */
+  :root { --accordion-speed: 0.5s; }
+  .js .section-body {
+    display: grid;
+    grid-template-rows: 0fr;
+    visibility: hidden;
+    transition: grid-template-rows var(--accordion-speed) ease, visibility var(--accordion-speed);
+  }
+  .js .section-body.open { grid-template-rows: 1fr; visibility: visible; }
+  .section-inner { overflow: hidden; min-height: 0; }
+  .section-inner > :last-child { margin-bottom: 1rem; }
+  @media (prefers-reduced-motion: reduce) {
+    .js .section-body { transition: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <!-- BANNER -->
+       <div class="banner">
+         <picture>
+           <source srcset="images/logo_nobg_dark.webp" media="(prefers-color-scheme: dark)">
+           <img       src="images/logo_nobg_light.webp" alt="IslandTech Computer Group banner" width="1300">
+         </picture>
+       </div>
+       <!--Suggested size: 1600 x 400 px (4:1). Keep any text in the image to a minimum. -->
+
+  <header>
+    <!--h1>IslandTech Computer Group</h1-->
+    <p class="tagline">IslandTech Computer Group provides Oracle database development, data warehousing, systems analysis and reporting consulting. Serving clients since 1997.</p>
+    <p>We are based in British Columbia on Vancouver Island. We provide systems analysis and support, build and maintain data warehouses, ETL and reporting, and modernize and automate application deployment pipelines.  Able to work independently or cooperatively as part of a larger team.</p>
+  </header>
+
+  <section data-accordion>
+    <h2 class="section-title">Services</h2>
+    <div class="section-body">
+      <dl class="services">
+        <dt>Data warehousing and ETL</dt>
+        <dd>Design, build and maintain data warehouses and the processes that load them, with a clear data model and dependable, well-documented data flows.</dd>
+
+        <dt>Database development</dt>
+        <dd>New development and enhancement of database applications, including schema design, application logic, data access and performance tuning.</dd>
+
+        <dt>Reporting and data analysis</dt>
+        <dd>Design and delivery of reports for business users, plus data analysis to investigate issues and answer questions.</dd>
+
+        <dt>DevOps and Release automation</dt>
+        <dd>Set up repeatable, automated deployment of database, reporting and application changes, so releases are faster, safer and don't depend on manual steps.</dd>
+
+        <dt>Systems analysis and integration</dt>
+        <dd>Connect systems and move data between them using secure, standards-based interfaces.</dd>
+
+        <dt>Support and documentation</dt>
+        <dd>Ongoing support and maintenance of existing applications, along with requirements analysis, technical documentation and user training.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section data-accordion>
+    <h2 class="section-title">Selected work</h2>
+    <div class="section-body">
+      <p>Client details are confidential, so these examples are anonymized.</p>
+
+      <dt>One-click release automation</dt>
+      <p>For a provincial government financial data warehouse, we replaced a multi-person manual release process with an automated pipeline using Jenkins and GitHub Actions. One person can now release reports, applications and database changes across delivery, test and production databases in a single step. This removed the multi-week scheduling lead time and cut emergency-fix turnaround from multiple days to a single afternoon.</p>
+
+      <dt>Data feed migration to a REST API</dt>
+      <p>We moved a PeopleSoft data feed from a direct Oracle database extract to REST access with JWT authentication against a cloud-hosted source on Oracle Cloud Infrastructure. We developed the PL/SQL components that handled the REST layer and isolated the change from other components.</p>
+
+      <dt>Modernize membership application</dt>
+      <dd>Integrated disparate data sources into an extensible custom cloud-based HR database application.  Supports training registrations and member service histories into a cohesive system, to provide operational support and strategic information to stakeholders.</dd>
+    </div>
+  </section>
+
+  <section data-accordion>
+    <h2 class="section-title">Technology</h2>
+    <div class="section-body">
+      <dl>
+        <dt>Databases</dt>
+        <dd>Oracle 19c, 12c, 11g; SQL; PL/SQL; SQL*Loader; Oracle Partitioning; Virtual Private Database; Oracle Advanced Security; Oracle Financials R12; PeopleSoft schema; AirTable</dd>
+        <dt>Reporting and middleware</dt>
+        <dd>Oracle Reports 12c; Oracle Fusion Middleware / OAS 12c</dd>
+        <dt>DevOps and delivery</dt>
+        <dd>Git; Jenkins; GitHub Actions; Ansible; CI/CD; Docker</dd>
+        <dt>Application Integration and development</dt>
+        <dd>REST; JWT; JavaScript; Node; Discord</dd>
+        <dt>Systems Operations</dt>
+        <dd>bash/ksh; Vagrant; VirtualBox; Linux; RedHat/RHEL; CentOS; Debian; Oracle Linux; Rocky; Networking; SMB; DNS; SMTP; SSL; RAID</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section data-accordion>
+    <h2 class="section-title">Contact</h2>
+    <div class="section-body">
+      <dt>Contact</dt>
+      <dd><script type="text/javascript">document.write('<'+'a'+' '+'h'+'r'+'e'+'f'+'='+"'"+'m'+'a'+'i'+'l'+'t'+'o'+':'+'i'+'n'+'f'+'o'+'@'+'i'+'s'+'l'+'a'+'n'+'d'+'t'+'e'+'c'+'h'+'.'+'b'+'c'+'.'+'c'+'a'+"'"+'>'+'E'+'m'+'a'+'i'+'l'+' '+'u'+'s'+' '+'h'+'e'+'r'+'e'+'<'+'/'+'a'+'>');</script></dd>
+      <dt>Engagements</dt>
+      <dd>Contract and fixed-scope projects with limited or open-ended timelines</dd>
+      <dt>Insurance</dt>
+      <dd>Commercial general liability and errors and omissions coverage. Certificates available on request.</dd>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 IslandTech Computer Group</p>
+  </footer>
+</main>
+
+<script>
+/* Minimal accordion. Sections start collapsed and open on click.
+   Without JavaScript, every section stays visible. */
+(function () {
+  let sections = document.querySelectorAll('[data-accordion]');
+  sections.forEach(function (section, i) {
+    let title = section.querySelector('.section-title');
+    let body = section.querySelector('.section-body');
+    let label = title.textContent;
+    let bodyId = 'section-body-' + i;
+
+    body.id = bodyId;
+    let inner = document.createElement('div');
+    inner.className = 'section-inner';
+    while (body.firstChild) { inner.appendChild(body.firstChild); }
+    body.appendChild(inner);
+
+    let button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'toggle';
+    button.setAttribute('aria-expanded', 'false');
+    button.setAttribute('aria-controls', bodyId);
+    button.textContent = label;
+
+    title.textContent = '';
+    title.appendChild(button);
+
+    button.addEventListener('click', function () {
+      let open = button.getAttribute('aria-expanded') === 'true';
+      button.setAttribute('aria-expanded', String(!open));
+      body.classList.toggle('open', !open);
+    });
+  });
+})();
+</script>
+</body>
+</html>
